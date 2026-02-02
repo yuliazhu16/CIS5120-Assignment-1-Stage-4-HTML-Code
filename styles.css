@@ -1,0 +1,319 @@
+
+:root {
+  --bg: #0b1220;
+  --panel: #121c32;
+  --card: rgba(255, 255, 255, 0.06);
+  --stroke: rgba(255, 255, 255, 0.10);
+  --text: #eef3ff;
+  --muted: #97a6c8;
+
+  --primary: #1f3b74;
+  --good: #4ee59a;
+  --warn: #ffcc66;
+  --conflict: #ff6b6b;
+
+  --conflictBg: rgba(255, 107, 107, 0.14);
+  --safeBg: rgba(255, 255, 255, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #070b13;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.phone {
+  width: 390px;
+  height: 844px;
+  background: linear-gradient(180deg, var(--bg), #070b13 70%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+
+.header {
+  padding: 18px 18px 12px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  background: linear-gradient(180deg, rgba(18, 28, 50, 0.65), rgba(18, 28, 50, 0.25));
+}
+
+.toprow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  font-size: 18px;
+}
+
+.pill {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--stroke);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  white-space: nowrap;
+}
+
+.planToggle {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.planBtn {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--stroke);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  cursor: default;
+  font-weight: 700;
+}
+
+.planBtn.active {
+  background: rgba(31, 59, 116, 0.55);
+  border-color: rgba(31, 59, 116, 0.9);
+  color: var(--text);
+}
+
+.searchRow {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.searchRow input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--stroke);
+  border-radius: 14px;
+  padding: 12px 12px;
+  color: var(--text);
+  outline: none;
+}
+
+.searchRow button {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--stroke);
+  color: var(--text);
+  border-radius: 14px;
+  padding: 12px 14px;
+  cursor: default;
+}
+
+.filters {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  font-size: 11px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--stroke);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(238, 243, 255, 0.9);
+}
+
+.chip.muted {
+  color: var(--muted);
+}
+
+.chip.good {
+  border-color: rgba(78, 229, 154, 0.35);
+}
+
+.chip.warn {
+  border-color: rgba(255, 204, 102, 0.35);
+}
+
+.legend {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.legendSpacer {
+  width: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--conflict);
+  box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.14);
+}
+
+.dot.safe {
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08);
+}
+
+.content {
+  padding: 14px 18px 110px 18px;
+  overflow: auto;
+  height: calc(844px - 180px);
+}
+
+.sectionTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 6px 0 10px 0;
+}
+
+.sectionTitle h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sectionTitle span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.course {
+  border: 1px solid var(--stroke);
+  border-radius: 18px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: var(--safeBg);
+}
+
+.course.conflict {
+  background: var(--conflictBg);
+  border-color: rgba(255, 107, 107, 0.38);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.title {
+  font-weight: 900;
+  font-size: 13px;
+  margin: 0;
+}
+
+.meta {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.badgeCol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--stroke);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(238, 243, 255, 0.92);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.badge.conflict {
+  border-color: rgba(255, 107, 107, 0.45);
+  color: rgba(255, 220, 220, 0.95);
+}
+
+.badge.waitlist {
+  border-color: rgba(255, 204, 102, 0.35);
+  color: rgba(255, 240, 210, 0.95);
+}
+
+.chipsRow {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--stroke);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: default;
+}
+
+.btn.primary {
+  border-color: rgba(31, 59, 116, 0.8);
+  background: rgba(31, 59, 116, 0.45);
+}
+
+.bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 18px 18px 18px;
+  background: linear-gradient(180deg, rgba(7, 11, 19, 0), rgba(7, 11, 19, 0.92) 25%, rgba(7, 11, 19, 1));
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.bottomRow {
+  display: flex;
+  gap: 10px;
+}
+
+.bottom .btn {
+  padding: 12px 10px;
+  border-radius: 16px;
+}
+
+.helper {
+  margin-top: 10px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.35;
+}

@@ -1,0 +1,145 @@
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PennPlan+ — Explore</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="phone">
+    <div class="header">
+      <div class="toprow">
+        <div class="brand">PennPlan+</div>
+        <div class="pill">Explore • Conflicts shown before adding</div>
+      </div>
+
+      <div class="planToggle">
+        <div class="planBtn active">Plan A</div>
+        <div class="planBtn">Plan B</div>
+      </div>
+
+      <div class="searchRow">
+        <input type="text" value="Search CIS/ESE/STAT… (example)" aria-label="Search" />
+        <button aria-label="Filters">Filters</button>
+      </div>
+
+      <div class="filters">
+        <div class="chip">Difficulty: Medium</div>
+        <div class="chip">Assessment: Project</div>
+        <div class="chip muted">Workload: 6–10 hrs/wk</div>
+        <div class="chip muted">Instructor ≥ 4.0</div>
+      </div>
+
+      <div class="legend">
+        <div class="dot safe"></div><div>No conflict</div>
+        <div class="legendSpacer"></div>
+        <div class="dot"></div><div>Conflicts with selected plan</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="sectionTitle">
+        <h2>Search results</h2>
+        <span>Tap add → Plan A / Plan B</span>
+      </div>
+
+      <div class="course">
+        <div class="row">
+          <div>
+            <p class="title">CIS 5120 — Human-Computer Interaction</p>
+            <div class="meta">
+              1.0 CU • MW 1:45–3:15 • Instructor: Staff<br/>
+              Location: Towne Building • Commute: ~10 min
+            </div>
+          </div>
+          <div class="badgeCol">
+            <div class="badge waitlist">Waitlist: 12 • You: #4 (~Top 35%)</div>
+            <div class="badge">Risk: Medium</div>
+          </div>
+        </div>
+
+        <div class="chipsRow">
+          <div class="chip good">Difficulty: Medium</div>
+          <div class="chip">Project-heavy</div>
+          <div class="chip muted">Workload: 8–10 hrs/wk</div>
+          <div class="chip muted">Grades: mostly B+/A-</div>
+        </div>
+
+        <div class="actions">
+          <div class="btn primary">Add to Plan A</div>
+          <div class="btn">Add to Plan B</div>
+        </div>
+      </div>
+
+      <div class="course conflict">
+        <div class="row">
+          <div>
+            <p class="title">ESE 5460 — Applied Machine Learning</p>
+            <div class="meta">
+              1.0 CU • MW 2:00–3:30 • Instructor: Prof. L.<br/>
+              Location: Levine Hall • Commute: tight if back-to-back
+            </div>
+          </div>
+          <div class="badgeCol">
+            <div class="badge conflict">Time conflict in Plan A</div>
+            <div class="badge waitlist">Waitlist: 28 • You: #19 (~Top 70%)</div>
+          </div>
+        </div>
+
+        <div class="chipsRow">
+          <div class="chip warn">Difficulty: Hard</div>
+          <div class="chip">Mixed (Project + Exam)</div>
+          <div class="chip muted">Workload: 12–15 hrs/wk</div>
+          <div class="chip muted">Instructor style: fast-paced</div>
+        </div>
+
+        <div class="actions">
+          <div class="btn primary">Add to Plan A</div>
+          <div class="btn">Add to Plan B</div>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="row">
+          <div>
+            <p class="title">STAT 4300 — Probability</p>
+            <div class="meta">
+              1.0 CU • TR 12:00–1:30 • Instructor: Staff<br/>
+              Location: DRL • Commute: ~7 min
+            </div>
+          </div>
+          <div class="badgeCol">
+            <div class="badge waitlist">Waitlist: 6 • You: #2 (~Top 35%)</div>
+            <div class="badge">Risk: Low</div>
+          </div>
+        </div>
+
+        <div class="chipsRow">
+          <div class="chip good">Difficulty: Medium</div>
+          <div class="chip">Exam-heavy</div>
+          <div class="chip muted">Workload: 6–8 hrs/wk</div>
+          <div class="chip muted">Skills: calc, linear algebra</div>
+        </div>
+
+        <div class="actions">
+          <div class="btn primary">Add to Plan A</div>
+          <div class="btn">Add to Plan B</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <div class="bottomRow">
+        <div class="btn primary">Export selected plan (.ics)</div>
+        <div class="btn">View schedule</div>
+      </div>
+      <div class="helper">
+        Export creates a calendar file you can import into your personal calendar for reminders.
+        Waitlist and workload chips are shown in the browse step to reduce tab-switching.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
